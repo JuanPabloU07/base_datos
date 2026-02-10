@@ -39,7 +39,7 @@ const userSchema = new mongoose.Schema({
   },
 }, {timestamps: true} );
 
-const Users = mongoose.model("users", userSchema)
+const Users = mongoose.models("users", userSchema)
 
 export default Users;
 
